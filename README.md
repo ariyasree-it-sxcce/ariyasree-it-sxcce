@@ -55,18 +55,7 @@
 | [python_pattern](https://github.com/ariyasree-it-sxcce/python_pattern) | Python pattern-printing exercises |
 | [Assignments](https://github.com/ariyasree-it-sxcce/Assignments) | Coursework and academic assignments |
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ariyasree-it-sxcce&show_icons=true&theme=default" alt="Ariya's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ariyasree-it-sxcce" alt="Ariya's GitHub Streak" />
-</p>
 
 ---
 
-<p align="center"><i>Thanks for stopping by — always open to learning and collaborating! 🚀</i></p>
+<p align="center"><i>Thanks for stopping by — always open to learning and collaborating! 🚀</i
